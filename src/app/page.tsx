@@ -5,6 +5,7 @@ import { AdvancedControls } from '@/components/image-generation/advanced-control
 import { ImageGallery } from '@/components/image-generation/image-gallery';
 import { ApiTester } from '@/components/api/api-tester';
 import { ApiDocs } from '@/components/api/api-docs';
+import { GitHubPushButton } from '@/components/github/github-push-button';
 import { useImageStore } from '@/store/image-store';
 import { Sparkles, Image as ImageIcon, Code2 } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
@@ -36,6 +37,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="flex items-center gap-3">
+                <GitHubPushButton />
                 <span className="px-3 py-1 rounded-full text-xs font-medium glass-card text-purple-300">
                   {images.length} images generated
                 </span>
